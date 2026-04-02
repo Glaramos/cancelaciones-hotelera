@@ -142,16 +142,8 @@ Este dashboard permite:
 
 ---
 
-## 📷 Vista del Dashboard
-
-Agregar aquí el GIF del proyecto:
-
-![Vista del Dashboard](hotel-booking-dashboard.gif)
-
----
-
 ## 👩‍💻 Autor
 
-**Gladys**  
+**Gladys Ramos**  
 Analista de Datos  
-Herramientas: Excel | SQL | Python | Power BI
+Herramientas: Excel 
